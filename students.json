@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Venkata Lakshmi",
+        "age": 21,
+        "course": "Python",
+        "city": "Vizag",
+        "date_added": "2026-09-11 07:11:31.799037"
+    },
+    {
+        "name": "Padma",
+        "age": 23,
+        "course": "DevOps",
+        "city": "Visakhapatnam",
+        "date_added": "2026-09-11 07:13:21.005862"
+    }
+]
